@@ -1,6 +1,6 @@
 [submodule "submodules/InfiniRT"]
 	path = submodules/InfiniRT
-	url = https://github.com/InfiniTensor/InfiniRT.git
+	url = ../InfiniRT.git
 [submodule "submodules/InfiniOps"]
 	path = submodules/InfiniOps
 	url = ../InfiniOps.git
